@@ -1,5 +1,5 @@
 export const mfConfig = {
-  name: "product_detail_page",
+  name: "pdp",
   exposes: {},
   shared: ["react", "react-dom"],
 };

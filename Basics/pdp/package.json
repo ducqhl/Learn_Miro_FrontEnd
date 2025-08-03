@@ -1,5 +1,5 @@
 {
-  "name": "product-detail-page",
+  "name": "pdp",
   "version": "0.0.1",
   "scripts": {
     "build": "NODE_ENV=production rspack build",
@@ -26,7 +26,6 @@
   "dependencies": {
     "@module-federation/enhanced": "^0.8.9",
     "react": "^19.0.0",
-    "react-dom": "^19.0.0",
-    "zephyr-rspack-plugin": "^0.0.50"
+    "react-dom": "^19.0.0"
   }
 }
